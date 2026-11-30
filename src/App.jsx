@@ -27,7 +27,7 @@ const HOME_URL = 'https://7lbsaa1.github.io/7lbsaa/';
 const FOOTER_LINKS = [
   { label: 'الصفحة الرئيسية', href: HOME_URL },
   { label: 'تواصل معنا', href: 'https://7lbsaa1.github.io/7lbsaa.contact-us/' },
-  { label: 'منصة زيادة جودة الصور', href: HOME_URL },
+  { label: 'منصة زيادة جودة الصور', href: 'https://7lbsaa1.github.io/AI-PHOTO.7lbsaa/' },
   { label: 'منصة التمبلتات والميمز', href: 'https://memes-7lbsaa.vercel.app/' },
 ];
 const SOCIALS = [
